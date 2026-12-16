@@ -7,8 +7,6 @@
     - title: Ежемесячная подписка
       description: От 10 рублей! Boosty
       url: https://boosty.to/veganrussian
-    - title: Реклама у нас
-      url: https://veganrussian.ru/pr
     - title: Волонтёрство
       description: Как можно помочь Vegan Russian?
       url: https://veganrussian.notion.site/Vegan-Russian-ab7358963a574728a90483d15297736e?pvs=4
@@ -17,30 +15,23 @@
 
 - section: Контакты
   links:
-    - title: Все наши контакты
-      url: https://veganrussian.notion.site/Vegan-Russian-88c5bf34c1f447508d90b21f8ffa2d63?pvs=4
     - title: Мы в телеграм
-      url: https://t.me/veganrussiantg
-    - title: Заявка на разбан
-      url: https://forms.gle/z8TC9mUXy34Fp8zW9
+      url: https://t.me/vegan_russian
+    - title: Наш канал
+      url: https://t.me/veganlegacy
 
-- section: Новые проекты
-  links:
-    - title: Веганская библиотека
-      description: Для всех!
-      url: https://veganrussian.ru/veganskaya-biblioteka/
-
-- section: Другие проекты
+- section: Наши проекты
   links:
     - title: Vegan Russian
       description: Продукты, косметика, гайды, статьи
       url: https://veganrussian.ru/
-    - title: ебот
+    - title: Ебот
       description: Проверяет по вегану ли ешки
       url: https://t.me/veganeshkibot
-    - title: Vegan Map
-      description: Веганская карта, которой можно доверять
-      url: http://vegan-map.ru/
+    - title: Фильм про приют Земляне
+      url: https://youtu.be/J8kISbkU8vI 
+    - title: Travel like a vegan
+      url: https://t.me/travellikeavegan
 
 - section: Для детей и родителей
   links:
@@ -61,12 +52,26 @@
 
 - section: Конкурсы и мероприятия
   links:
-    - title: Vegan Halloween 🎃
+    - title: Vegan Halloween 
       description: Конкурс кулинарных рецептов
       url: https://halloween.veganrussian.ru/
 
 - section: Закрыто
   links:
+    - title: Vegan Horeca
+      url: https://www.veganhoreca.ru/
+    - title: Сертификация по вегану
+      url: https://vegancert.ru/
+    - title: Мерч
+      url: https://www.ozon.ru/category/futbolki-zhenskie-7508/vegan-merch-101063305/
+    - title: Премия Выбор веганов
+      url: https://vegan-awards.ru/
+    - title: Веган шеринг
+      url: https://t.me/+rNbd7uUomSllZTdi
+    - title: Vegan Map
+      url: http://vegan-map.ru/
+    - title: Веганская библиотека
+      url: https://veganrussian.ru/veganskaya-biblioteka/
     - title: Vegan Russian Podcast
       description: Вероятно, у подкаста была не самая интересная тема + не хватало пиара. Возможно, позже попробуем ещё раз
       url: https://t.me/veganrussianpodcast
