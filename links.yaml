@@ -7,11 +7,6 @@
     - title: Ежемесячная подписка
       description: От 10 рублей! Boosty
       url: https://boosty.to/veganrussian
-    - title: Волонтёрство
-      description: Как можно помочь Vegan Russian?
-      url: https://veganrussian.notion.site/Vegan-Russian-ab7358963a574728a90483d15297736e?pvs=4
-    - title: Финансовый отчёт
-      url: https://docs.google.com/spreadsheets/d/1quq36U7GROYxzURq0bUUk-9MmhQ42rnxynN2Nd03SYw/edit?usp=sharing
 
 - section: Контакты
   links:
@@ -44,12 +39,6 @@
       description: Рассказы веганских родителей + чат для общения
       url: https://t.me/veganchildren
 
-- section: Благотворительность
-  links:
-    - title: B12 — нуждающимся
-      description: Поддерживаем здоровье вегано_к
-      url: https://b12.veganrussian.ru/
-
 - section: Конкурсы и мероприятия
   links:
     - title: Vegan Halloween 
@@ -58,6 +47,8 @@
 
 - section: Закрыто
   links:
+    - title: B12 — нуждающимся
+      url: https://b12.veganrussian.ru/
     - title: Vegan Horeca
       url: https://www.veganhoreca.ru/
     - title: Сертификация по вегану
